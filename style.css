@@ -1,0 +1,33 @@
+
+body {
+    background-color: rgb(175, 168, 180);
+
+}
+.h1 {
+
+    background-color: rgb(22, 194, 6);
+    text-align: center;
+    padding-top: 50px;
+    margin-top: 0px;
+    padding: 50px;
+
+    font-family: monospace;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+
+
+
+ul {
+   margin-left: 30px;
+   display: flex;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   font-size: 50px;
+   color: black;
+}
+li {
+    
+    margin-right: 200px;
+    padding: 5px;
+}
